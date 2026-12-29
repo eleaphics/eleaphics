@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Angga Prasetyo 👋
 
-<!--
-**eleaphics/eleaphics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **Eleaphic Store** — I build practical automation, web tools, and digital commerce systems from Indonesia.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Telegram commerce bots and payment workflows
+- Web storefronts, landing pages, and admin dashboards
+- Business automation for orders, stock, and customer delivery
+- UI/UX and visual design for digital products
+
+## Currently exploring
+
+- AI-assisted product development
+- Mobile-first commerce experiences
+- Reliable automation with clear operational safeguards
+
+## Connect
+
+- Website: https://app.eleaphic.com
+- Telegram: https://t.me/gedeeebot
