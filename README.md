@@ -18,6 +18,7 @@ Founder of **Eleaphic Store** — I build practical automation, web tools, and d
 ## Featured project
 
 - **[Museketir](https://github.com/eleaphics/museketir)** — Android app for using multiple Muse accounts on one phone, with separate sessions, groups, and broadcast. [Download](https://bossnya.ai.id/museketir)
+- **[HINO Persada Link — CRM Account 360](https://github.com/eleaphics/crmhinoplr-sales)** — Sales CRM for customers, prospects, visits, and reports. [Open app](https://sales.crmhinoplr.web.id)
 
 ## Connect
 
