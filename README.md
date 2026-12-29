@@ -15,6 +15,10 @@ Founder of **Eleaphic Store** — I build practical automation, web tools, and d
 - Mobile-first commerce experiences
 - Reliable automation with clear operational safeguards
 
+## Featured project
+
+- **[Museketir](https://github.com/eleaphics/museketir)** — Android app for using multiple Muse accounts on one phone, with separate sessions, groups, and broadcast. [Download](https://bossnya.ai.id/museketir)
+
 ## Connect
 
 - Website: https://app.eleaphic.com
